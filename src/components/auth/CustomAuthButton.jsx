@@ -4,7 +4,7 @@ export default function CustomAuthButton({ text }) {
   return (
     <button
       type="submit"
-      className="inline-block rounded-sm h-10 w-full text-center bg-blue-600 px-8 py-3 text-sm font-medium text-white "
+      className="w-full mt-8 bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2.5 rounded-lg transition duration-200 ease-in-out"
     >
       {text}
     </button>
